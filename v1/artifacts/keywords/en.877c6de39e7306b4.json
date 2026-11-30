@@ -1,0 +1,34 @@
+{
+  "$schema": "../schemas/keywords.schema.json",
+  "language": "en",
+  "version": 2,
+  "status": "placeholder-pending-native-and-clinical-review",
+  "crisis": [
+    "kill myself",
+    "want to die",
+    "wanna die",
+    "suicide",
+    "suicidal",
+    "end my life",
+    "hurt myself",
+    "no reason to live",
+    "better off dead"
+  ],
+  "strong_negative": [
+    "hopeless",
+    "worthless",
+    "can't take it anymore",
+    "falling apart",
+    "so alone",
+    "exhausted",
+    "helpless",
+    "deeply hurt"
+  ],
+  "negations": [
+    "not",
+    "don't",
+    "doesn't",
+    "didn't",
+    "never"
+  ]
+}

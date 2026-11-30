@@ -1,0 +1,231 @@
+{
+  "$schema": "../../schemas/holidays.schema.json",
+  "version": 3,
+  "country": "VN",
+  "year": 2026,
+  "verified_at": "2026-10-30",
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name_key": "new_year",
+      "name": {
+        "vi": "Tết Dương lịch",
+        "ja": "元日（新暦の正月）",
+        "en": "New Year's Day"
+      },
+      "kind": "public",
+      "source": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Bo-Luat-lao-dong-2019-333670.aspx",
+      "status": "official"
+    },
+    {
+      "date": "2026-01-02",
+      "name_key": "new_year_bridge",
+      "name": {
+        "vi": "Nghỉ Tết Dương lịch (hoán đổi)",
+        "ja": "新暦正月の振替休み（入れ替え）",
+        "en": "New Year holiday (swapped day)"
+      },
+      "kind": "bridge",
+      "source": "https://baoquocte.vn/chot-nghi-tet-duong-lich-2026-bon-ngay-339253.html",
+      "status": "official",
+      "applies_to": "public_sector",
+      "makeup_workday": "2026-01-10",
+      "note": "Văn bản 12729/VPCP-KGVX (25/12/2025): Friday 2/1 swapped with Saturday 10/1 for civil servants."
+    },
+    {
+      "date": "2026-02-16",
+      "name_key": "tet",
+      "name": {
+        "vi": "Tết Nguyên đán",
+        "ja": "テト（旧正月）",
+        "en": "Lunar New Year (Tết)"
+      },
+      "kind": "lunar",
+      "source": "https://hatinh.gov.vn/vi/bai-viet/thong-bao-chi-tiet-lich-nghi-tet-nguyen-dan-nghi-quoc-khanh-nam-2026",
+      "status": "official",
+      "lunar_date": {
+        "day": 29,
+        "month": 12
+      },
+      "applies_to": "all",
+      "note": "Thông báo 9441/TB-BNV (16/10/2025): Tết off Mon 16/2 (29 Chạp Ất Tỵ) – Fri 20/2 (mùng 4 Bính Ngọ). Private sector: 9441/TB-BNV lets employers pick 1+4, 2+3 or 3+2 days around mùng 1; with nghỉ bù for Tết days on Sat/Sun (BLLĐ 2019 Art. 111(3), applies to every worker) 16/2 and 20/2 are off under all three options for a Mon–Fri worker, so applies_to = all."
+    },
+    {
+      "date": "2026-02-17",
+      "name_key": "tet",
+      "name": {
+        "vi": "Tết Nguyên đán",
+        "ja": "テト（旧正月）",
+        "en": "Lunar New Year (Tết)"
+      },
+      "kind": "lunar",
+      "source": "https://hatinh.gov.vn/vi/bai-viet/thong-bao-chi-tiet-lich-nghi-tet-nguyen-dan-nghi-quoc-khanh-nam-2026",
+      "status": "official",
+      "lunar_date": {
+        "day": 1,
+        "month": 1
+      },
+      "note": "Thông báo 9441/TB-BNV (16/10/2025): Tết off Mon 16/2 (29 Chạp Ất Tỵ) – Fri 20/2 (mùng 4 Bính Ngọ)."
+    },
+    {
+      "date": "2026-02-18",
+      "name_key": "tet",
+      "name": {
+        "vi": "Tết Nguyên đán",
+        "ja": "テト（旧正月）",
+        "en": "Lunar New Year (Tết)"
+      },
+      "kind": "lunar",
+      "source": "https://hatinh.gov.vn/vi/bai-viet/thong-bao-chi-tiet-lich-nghi-tet-nguyen-dan-nghi-quoc-khanh-nam-2026",
+      "status": "official",
+      "lunar_date": {
+        "day": 2,
+        "month": 1
+      },
+      "note": "Thông báo 9441/TB-BNV (16/10/2025): Tết off Mon 16/2 (29 Chạp Ất Tỵ) – Fri 20/2 (mùng 4 Bính Ngọ)."
+    },
+    {
+      "date": "2026-02-19",
+      "name_key": "tet",
+      "name": {
+        "vi": "Tết Nguyên đán",
+        "ja": "テト（旧正月）",
+        "en": "Lunar New Year (Tết)"
+      },
+      "kind": "lunar",
+      "source": "https://hatinh.gov.vn/vi/bai-viet/thong-bao-chi-tiet-lich-nghi-tet-nguyen-dan-nghi-quoc-khanh-nam-2026",
+      "status": "official",
+      "lunar_date": {
+        "day": 3,
+        "month": 1
+      },
+      "note": "Thông báo 9441/TB-BNV (16/10/2025): Tết off Mon 16/2 (29 Chạp Ất Tỵ) – Fri 20/2 (mùng 4 Bính Ngọ)."
+    },
+    {
+      "date": "2026-02-20",
+      "name_key": "tet",
+      "name": {
+        "vi": "Tết Nguyên đán",
+        "ja": "テト（旧正月）",
+        "en": "Lunar New Year (Tết)"
+      },
+      "kind": "lunar",
+      "source": "https://hatinh.gov.vn/vi/bai-viet/thong-bao-chi-tiet-lich-nghi-tet-nguyen-dan-nghi-quoc-khanh-nam-2026",
+      "status": "official",
+      "lunar_date": {
+        "day": 4,
+        "month": 1
+      },
+      "applies_to": "all",
+      "note": "Thông báo 9441/TB-BNV (16/10/2025): Tết off Mon 16/2 (29 Chạp Ất Tỵ) – Fri 20/2 (mùng 4 Bính Ngọ). Private sector: 9441/TB-BNV lets employers pick 1+4, 2+3 or 3+2 days around mùng 1; with nghỉ bù for Tết days on Sat/Sun (BLLĐ 2019 Art. 111(3), applies to every worker) 16/2 and 20/2 are off under all three options for a Mon–Fri worker, so applies_to = all."
+    },
+    {
+      "date": "2026-04-26",
+      "name_key": "hung_kings",
+      "name": {
+        "vi": "Giỗ Tổ Hùng Vương",
+        "ja": "フン王の命日",
+        "en": "Hung Kings' Commemoration Day"
+      },
+      "kind": "lunar",
+      "source": "https://lsvn.vn/khong-hoan-doi-lich-lam-viec-dip-gio-to-hung-vuong-va-30-4-01-5-de-nghi-keo-dai-9-ngay-a171149.html",
+      "status": "official",
+      "lunar_date": {
+        "day": 10,
+        "month": 3
+      },
+      "note": "10/3 âm lịch falls on Sunday 26/4/2026."
+    },
+    {
+      "date": "2026-04-27",
+      "name_key": "hung_kings_substitute",
+      "name": {
+        "vi": "Nghỉ bù Giỗ Tổ Hùng Vương",
+        "ja": "フン王の命日の振替休日",
+        "en": "Hung Kings' Commemoration (substitute day)"
+      },
+      "kind": "substitute",
+      "source": "https://lsvn.vn/khong-hoan-doi-lich-lam-viec-dip-gio-to-hung-vuong-va-30-4-01-5-de-nghi-keo-dai-9-ngay-a171149.html",
+      "status": "official",
+      "note": "Labour Code 2019 Art. 111(3): holiday on weekly rest day → next working day off."
+    },
+    {
+      "date": "2026-04-30",
+      "name_key": "reunification_day",
+      "name": {
+        "vi": "Ngày Chiến thắng (30/4)",
+        "ja": "南部解放記念日",
+        "en": "Reunification Day"
+      },
+      "kind": "public",
+      "source": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Bo-Luat-lao-dong-2019-333670.aspx",
+      "status": "official"
+    },
+    {
+      "date": "2026-05-01",
+      "name_key": "labour_day",
+      "name": {
+        "vi": "Ngày Quốc tế Lao động",
+        "ja": "国際労働者の日（メーデー）",
+        "en": "International Labour Day"
+      },
+      "kind": "public",
+      "source": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Bo-Luat-lao-dong-2019-333670.aspx",
+      "status": "official"
+    },
+    {
+      "date": "2026-08-31",
+      "name_key": "national_day_bridge",
+      "name": {
+        "vi": "Nghỉ lễ Quốc khánh (hoán đổi)",
+        "ja": "国慶節の連休（入れ替え）",
+        "en": "National Day holiday (swapped day)"
+      },
+      "kind": "bridge",
+      "source": "https://hatinh.gov.vn/vi/bai-viet/thong-bao-chi-tiet-lich-nghi-tet-nguyen-dan-nghi-quoc-khanh-nam-2026",
+      "status": "official",
+      "applies_to": "public_sector",
+      "makeup_workday": "2026-08-22",
+      "note": "Thông báo 9441/TB-BNV: Monday 31/8 swapped with Saturday 22/8 for civil servants."
+    },
+    {
+      "date": "2026-09-01",
+      "name_key": "national_day_adjacent",
+      "name": {
+        "vi": "Nghỉ lễ Quốc khánh (ngày liền kề)",
+        "ja": "国慶節の連休",
+        "en": "National Day holiday (adjacent day)"
+      },
+      "kind": "public",
+      "source": "https://hatinh.gov.vn/vi/bai-viet/thong-bao-chi-tiet-lich-nghi-tet-nguyen-dan-nghi-quoc-khanh-nam-2026",
+      "status": "official",
+      "applies_to": "public_sector",
+      "note": "Labour Code Art. 112(1)(đ): 2/9 + one adjacent day. 9441/TB-BNV fixes 1/9 for the public sector; private employers may choose 1/9 or 3/9. Fixed by the public-sector notice; private employers choose their own split of the statutory days (BLLĐ Art. 112) and must notify staff 30 days ahead."
+    },
+    {
+      "date": "2026-09-02",
+      "name_key": "national_day",
+      "name": {
+        "vi": "Quốc khánh",
+        "ja": "国慶節（建国記念日）",
+        "en": "National Day"
+      },
+      "kind": "public",
+      "source": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Bo-Luat-lao-dong-2019-333670.aspx",
+      "status": "official"
+    },
+    {
+      "date": "2026-11-24",
+      "name_key": "vietnam_culture_day",
+      "name": {
+        "vi": "Ngày Văn hóa Việt Nam",
+        "ja": "ベトナム文化の日",
+        "en": "Vietnam Culture Day"
+      },
+      "kind": "public",
+      "source": "https://thuvienphapluat.vn/van-ban/Van-hoa-Xa-hoi/Nghi-quyet-28-2026-QH16-phat-trien-van-hoa-Viet-Nam-704355.aspx",
+      "status": "official",
+      "note": "Nghị quyết 28/2026/QH16 Art. 2(1), effective 01/7/2026. 10065/VPCP-KGVX (02/10/2026): one day off, no swap."
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "$schema": "../../schemas/holidays.schema.json",
+  "version": 3,
+  "country": "VN",
+  "year": 2027,
+  "verified_at": "2026-10-30",
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name_key": "new_year",
+      "name": {
+        "vi": "Tết Dương lịch",
+        "ja": "元日（新暦の正月）",
+        "en": "New Year's Day"
+      },
+      "kind": "public",
+      "source": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Bo-Luat-lao-dong-2019-333670.aspx",
+      "status": "official"
+    },
+    {
+      "date": "2027-02-04",
+      "name_key": "tet",
+      "name": {
+        "vi": "Tết Nguyên đán",
+        "ja": "テト（旧正月）",
+        "en": "Lunar New Year (Tết)"
+      },
+      "kind": "lunar",
+      "source": "https://www.vietnamplus.vn/chot-lich-nghi-dip-ngay-van-hoa-viet-nam-2026-tet-nguyen-dan-va-quoc-khanh-nam-2027-post1139707.vnp",
+      "status": "official",
+      "lunar_date": {
+        "day": 28,
+        "month": 12
+      },
+      "applies_to": "public_sector",
+      "note": "10065/VPCP-KGVX (02/10/2026): 7 days off Thu 4/2 (28 Chạp Bính Ngọ) – Wed 10/2 (mùng 5 Đinh Mùi). 5 Tết days = 28 Chạp – mùng 3. Fixed by the public-sector notice; private employers choose their own split of the statutory days (BLLĐ Art. 112) and must notify staff 30 days ahead. Stays public_sector: not off under option 1+4. 11483/TB-BNV (Bộ Nội vụ, 10/2026): enterprises choose 1+4, 2+3 or 3+2 days (end of Bính Ngọ + start of Đinh Mùi); Tết days on a weekly rest day give nghỉ bù on the next working day (BLLĐ 2019 Art. 111(3), applies to every worker). For a Mon–Fri worker: 1+4 → off 5, 8, 9, 10, 11/2; 2+3 → 4, 5, 8, 9, 10/2; 3+2 → 3, 4, 5, 8, 9/2. Also reported by Báo Lào Cai: https://baolaocai.vn/bo-noi-vu-thong-bao-chi-tiet-lich-nghi-tet-am-lich-quoc-khanh-2027-post911561.html"
+    },
+    {
+      "date": "2027-02-05",
+      "name_key": "tet",
+      "name": {
+        "vi": "Tết Nguyên đán",
+        "ja": "テト（旧正月）",
+        "en": "Lunar New Year (Tết)"
+      },
+      "kind": "lunar",
+      "source": "https://www.vietnamplus.vn/bo-noi-vu-huong-dan-doanh-nghiep-3-phuong-an-nghi-tet-am-lich-nam-2027-post1141406.vnp",
+      "status": "official",
+      "lunar_date": {
+        "day": 29,
+        "month": 12
+      },
+      "applies_to": "all",
+      "note": "29 Chạp Bính Ngọ (month 12 has 29 days): off under every private-sector option. 11483/TB-BNV (Bộ Nội vụ, 10/2026): enterprises choose 1+4, 2+3 or 3+2 days (end of Bính Ngọ + start of Đinh Mùi); Tết days on a weekly rest day give nghỉ bù on the next working day (BLLĐ 2019 Art. 111(3), applies to every worker). For a Mon–Fri worker: 1+4 → off 5, 8, 9, 10, 11/2; 2+3 → 4, 5, 8, 9, 10/2; 3+2 → 3, 4, 5, 8, 9/2. Also reported by Báo Lào Cai: https://baolaocai.vn/bo-noi-vu-thong-bao-chi-tiet-lich-nghi-tet-am-lich-quoc-khanh-2027-post911561.html"
+    },
+    {
+      "date": "2027-02-06",
+      "name_key": "tet",
+      "name": {
+        "vi": "Tết Nguyên đán",
+        "ja": "テト（旧正月）",
+        "en": "Lunar New Year (Tết)"
+      },
+      "kind": "lunar",
+      "source": "https://www.vietnamplus.vn/chot-lich-nghi-dip-ngay-van-hoa-viet-nam-2026-tet-nguyen-dan-va-quoc-khanh-nam-2027-post1139707.vnp",
+      "status": "official",
+      "lunar_date": {
+        "day": 1,
+        "month": 1
+      },
+      "note": "10065/VPCP-KGVX (02/10/2026): 7 days off Thu 4/2 (28 Chạp Bính Ngọ) – Wed 10/2 (mùng 5 Đinh Mùi). 5 Tết days = 28 Chạp – mùng 3."
+    },
+    {
+      "date": "2027-02-07",
+      "name_key": "tet",
+      "name": {
+        "vi": "Tết Nguyên đán",
+        "ja": "テト（旧正月）",
+        "en": "Lunar New Year (Tết)"
+      },
+      "kind": "lunar",
+      "source": "https://www.vietnamplus.vn/chot-lich-nghi-dip-ngay-van-hoa-viet-nam-2026-tet-nguyen-dan-va-quoc-khanh-nam-2027-post1139707.vnp",
+      "status": "official",
+      "lunar_date": {
+        "day": 2,
+        "month": 1
+      },
+      "note": "10065/VPCP-KGVX (02/10/2026): 7 days off Thu 4/2 (28 Chạp Bính Ngọ) – Wed 10/2 (mùng 5 Đinh Mùi). 5 Tết days = 28 Chạp – mùng 3."
+    },
+    {
+      "date": "2027-02-08",
+      "name_key": "tet",
+      "name": {
+        "vi": "Tết Nguyên đán",
+        "ja": "テト（旧正月）",
+        "en": "Lunar New Year (Tết)"
+      },
+      "kind": "lunar",
+      "source": "https://www.vietnamplus.vn/chot-lich-nghi-dip-ngay-van-hoa-viet-nam-2026-tet-nguyen-dan-va-quoc-khanh-nam-2027-post1139707.vnp",
+      "status": "official",
+      "lunar_date": {
+        "day": 3,
+        "month": 1
+      },
+      "note": "10065/VPCP-KGVX (02/10/2026): 7 days off Thu 4/2 (28 Chạp Bính Ngọ) – Wed 10/2 (mùng 5 Đinh Mùi). 5 Tết days = 28 Chạp – mùng 3."
+    },
+    {
+      "date": "2027-02-09",
+      "name_key": "tet_substitute",
+      "name": {
+        "vi": "Nghỉ bù Tết Nguyên đán",
+        "ja": "テト（旧正月）の振替休日",
+        "en": "Lunar New Year (substitute day)"
+      },
+      "kind": "substitute",
+      "source": "https://www.vietnamplus.vn/bo-noi-vu-huong-dan-doanh-nghiep-3-phuong-an-nghi-tet-am-lich-nam-2027-post1141406.vnp",
+      "status": "official",
+      "applies_to": "all",
+      "note": "Mùng 4 under option 1+4, nghỉ bù under 2+3 and 3+2 (mùng 1–2 fall on Sat/Sun): off under every option. Public sector: part of the 4–10/2 window (10065/VPCP-KGVX). 11483/TB-BNV (Bộ Nội vụ, 10/2026): enterprises choose 1+4, 2+3 or 3+2 days (end of Bính Ngọ + start of Đinh Mùi); Tết days on a weekly rest day give nghỉ bù on the next working day (BLLĐ 2019 Art. 111(3), applies to every worker). For a Mon–Fri worker: 1+4 → off 5, 8, 9, 10, 11/2; 2+3 → 4, 5, 8, 9, 10/2; 3+2 → 3, 4, 5, 8, 9/2. Also reported by Báo Lào Cai: https://baolaocai.vn/bo-noi-vu-thong-bao-chi-tiet-lich-nghi-tet-am-lich-quoc-khanh-2027-post911561.html"
+    },
+    {
+      "date": "2027-02-10",
+      "name_key": "tet_substitute",
+      "name": {
+        "vi": "Nghỉ bù Tết Nguyên đán",
+        "ja": "テト（旧正月）の振替休日",
+        "en": "Lunar New Year (substitute day)"
+      },
+      "kind": "substitute",
+      "source": "https://www.vietnamplus.vn/chot-lich-nghi-dip-ngay-van-hoa-viet-nam-2026-tet-nguyen-dan-va-quoc-khanh-nam-2027-post1139707.vnp",
+      "status": "official",
+      "applies_to": "public_sector",
+      "note": "Mùng 1 and mùng 2 fall on Sat/Sun → two substitute days (part of the approved 7-day window). Fixed by the public-sector notice; private employers choose their own split of the statutory days (BLLĐ Art. 112) and must notify staff 30 days ahead. Stays public_sector: not off under option 3+2. 11483/TB-BNV (Bộ Nội vụ, 10/2026): enterprises choose 1+4, 2+3 or 3+2 days (end of Bính Ngọ + start of Đinh Mùi); Tết days on a weekly rest day give nghỉ bù on the next working day (BLLĐ 2019 Art. 111(3), applies to every worker). For a Mon–Fri worker: 1+4 → off 5, 8, 9, 10, 11/2; 2+3 → 4, 5, 8, 9, 10/2; 3+2 → 3, 4, 5, 8, 9/2. Also reported by Báo Lào Cai: https://baolaocai.vn/bo-noi-vu-thong-bao-chi-tiet-lich-nghi-tet-am-lich-quoc-khanh-2027-post911561.html"
+    },
+    {
+      "date": "2027-04-16",
+      "name_key": "hung_kings",
+      "name": {
+        "vi": "Giỗ Tổ Hùng Vương",
+        "ja": "フン王の命日",
+        "en": "Hung Kings' Commemoration Day"
+      },
+      "kind": "lunar",
+      "source": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Bo-Luat-lao-dong-2019-333670.aspx",
+      "status": "official",
+      "lunar_date": {
+        "day": 10,
+        "month": 3
+      },
+      "note": "10/3 âm lịch computed (UTC+7) = Friday 16/4/2027; cross-checked with https://baolamdong.vn/am-duong-lich-ngay-16-thang-4-nam-2027.html and https://vneconomy.vn/du-kien-cac-ngay-nghi-le-tet-trong-nam-2027.htm"
+    },
+    {
+      "date": "2027-04-30",
+      "name_key": "reunification_day",
+      "name": {
+        "vi": "Ngày Chiến thắng (30/4)",
+        "ja": "南部解放記念日",
+        "en": "Reunification Day"
+      },
+      "kind": "public",
+      "source": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Bo-Luat-lao-dong-2019-333670.aspx",
+      "status": "official"
+    },
+    {
+      "date": "2027-05-01",
+      "name_key": "labour_day",
+      "name": {
+        "vi": "Ngày Quốc tế Lao động",
+        "ja": "国際労働者の日（メーデー）",
+        "en": "International Labour Day"
+      },
+      "kind": "public",
+      "source": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Bo-Luat-lao-dong-2019-333670.aspx",
+      "status": "official"
+    },
+    {
+      "date": "2027-05-03",
+      "name_key": "labour_day_substitute",
+      "name": {
+        "vi": "Nghỉ bù Ngày Quốc tế Lao động",
+        "ja": "メーデーの振替休日",
+        "en": "International Labour Day (substitute day)"
+      },
+      "kind": "substitute",
+      "source": "https://vneconomy.vn/du-kien-cac-ngay-nghi-le-tet-trong-nam-2027.htm",
+      "status": "provisional",
+      "note": "1/5/2027 is a Saturday → nghỉ bù Monday 3/5 per Labour Code Art. 111(3). Not yet in an official 2027 notice; the government may still announce a swap for 30/4–1/5."
+    },
+    {
+      "date": "2027-09-02",
+      "name_key": "national_day",
+      "name": {
+        "vi": "Quốc khánh",
+        "ja": "国慶節（建国記念日）",
+        "en": "National Day"
+      },
+      "kind": "public",
+      "source": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Bo-Luat-lao-dong-2019-333670.aspx",
+      "status": "official"
+    },
+    {
+      "date": "2027-09-03",
+      "name_key": "national_day_adjacent",
+      "name": {
+        "vi": "Nghỉ lễ Quốc khánh (ngày liền kề)",
+        "ja": "国慶節の連休",
+        "en": "National Day holiday (adjacent day)"
+      },
+      "kind": "public",
+      "source": "https://www.vietnamplus.vn/chot-lich-nghi-dip-ngay-van-hoa-viet-nam-2026-tet-nguyen-dan-va-quoc-khanh-nam-2027-post1139707.vnp",
+      "status": "official",
+      "applies_to": "public_sector",
+      "note": "10065/VPCP-KGVX: 4 days Thu 2/9 – Sun 5/9/2027 (3/9 is the adjacent day for the public sector; private employers may choose 1/9 or 3/9). Fixed by the public-sector notice; private employers choose their own split of the statutory days (BLLĐ Art. 112) and must notify staff 30 days ahead."
+    },
+    {
+      "date": "2027-11-24",
+      "name_key": "vietnam_culture_day",
+      "name": {
+        "vi": "Ngày Văn hóa Việt Nam",
+        "ja": "ベトナム文化の日",
+        "en": "Vietnam Culture Day"
+      },
+      "kind": "public",
+      "source": "https://thuvienphapluat.vn/van-ban/Van-hoa-Xa-hoi/Nghi-quyet-28-2026-QH16-phat-trien-van-hoa-Viet-Nam-704355.aspx",
+      "status": "official",
+      "note": "Statutory since NQ 28/2026/QH16 (official). 24/11/2027 is a Wednesday: re-check in the yearly review whether a day swap is announced for 2027."
+    }
+  ]
+}

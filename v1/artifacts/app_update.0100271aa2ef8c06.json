@@ -1,0 +1,8 @@
+{
+  "$schema": "./schemas/app_update.schema.json",
+  "artifact": "app_update",
+  "version": 1,
+  "note": "ADR-46 force update. 0 = no enforcement. Raise per docs/runbooks/force-update.md (bump version; recommended_build >= min_build).",
+  "android": { "min_build": 0, "recommended_build": 0 },
+  "ios": { "min_build": 0, "recommended_build": 0 }
+}

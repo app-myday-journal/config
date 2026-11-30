@@ -1,0 +1,227 @@
+{
+  "$schema": "../../schemas/holidays.schema.json",
+  "version": 1,
+  "country": "JP",
+  "year": 2026,
+  "verified_at": "2026-10-30",
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name_key": "ganjitsu",
+      "name": {
+        "vi": "Ngày đầu năm mới",
+        "ja": "元日",
+        "en": "New Year's Day"
+      },
+      "kind": "public",
+      "source": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+      "status": "official"
+    },
+    {
+      "date": "2026-01-12",
+      "name_key": "seijin_no_hi",
+      "name": {
+        "vi": "Ngày Thành nhân",
+        "ja": "成人の日",
+        "en": "Coming of Age Day"
+      },
+      "kind": "public",
+      "source": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+      "status": "official"
+    },
+    {
+      "date": "2026-02-11",
+      "name_key": "kenkoku_kinen_no_hi",
+      "name": {
+        "vi": "Ngày Kỷ niệm Lập quốc",
+        "ja": "建国記念の日",
+        "en": "National Foundation Day"
+      },
+      "kind": "public",
+      "source": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+      "status": "official"
+    },
+    {
+      "date": "2026-02-23",
+      "name_key": "tenno_tanjobi",
+      "name": {
+        "vi": "Ngày sinh Thiên hoàng",
+        "ja": "天皇誕生日",
+        "en": "Emperor's Birthday"
+      },
+      "kind": "public",
+      "source": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+      "status": "official"
+    },
+    {
+      "date": "2026-03-20",
+      "name_key": "shunbun_no_hi",
+      "name": {
+        "vi": "Ngày Xuân phân",
+        "ja": "春分の日",
+        "en": "Vernal Equinox Day"
+      },
+      "kind": "public",
+      "source": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+      "status": "official"
+    },
+    {
+      "date": "2026-04-29",
+      "name_key": "showa_no_hi",
+      "name": {
+        "vi": "Ngày Chiêu Hòa",
+        "ja": "昭和の日",
+        "en": "Showa Day"
+      },
+      "kind": "public",
+      "source": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+      "status": "official"
+    },
+    {
+      "date": "2026-05-03",
+      "name_key": "kenpo_kinenbi",
+      "name": {
+        "vi": "Ngày Hiến pháp",
+        "ja": "憲法記念日",
+        "en": "Constitution Memorial Day"
+      },
+      "kind": "public",
+      "source": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+      "status": "official"
+    },
+    {
+      "date": "2026-05-04",
+      "name_key": "midori_no_hi",
+      "name": {
+        "vi": "Ngày Xanh",
+        "ja": "みどりの日",
+        "en": "Greenery Day"
+      },
+      "kind": "public",
+      "source": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+      "status": "official"
+    },
+    {
+      "date": "2026-05-05",
+      "name_key": "kodomo_no_hi",
+      "name": {
+        "vi": "Ngày Thiếu nhi",
+        "ja": "こどもの日",
+        "en": "Children's Day"
+      },
+      "kind": "public",
+      "source": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+      "status": "official"
+    },
+    {
+      "date": "2026-05-06",
+      "name_key": "furikae_kyujitsu",
+      "name": {
+        "vi": "Ngày nghỉ bù",
+        "ja": "振替休日",
+        "en": "Substitute Holiday"
+      },
+      "kind": "substitute",
+      "source": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+      "status": "official",
+      "note": "祝日法第3条第2項 (Constitution Memorial Day 5/3 fell on a Sunday)."
+    },
+    {
+      "date": "2026-07-20",
+      "name_key": "umi_no_hi",
+      "name": {
+        "vi": "Ngày của Biển",
+        "ja": "海の日",
+        "en": "Marine Day"
+      },
+      "kind": "public",
+      "source": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+      "status": "official"
+    },
+    {
+      "date": "2026-08-11",
+      "name_key": "yama_no_hi",
+      "name": {
+        "vi": "Ngày của Núi",
+        "ja": "山の日",
+        "en": "Mountain Day"
+      },
+      "kind": "public",
+      "source": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+      "status": "official"
+    },
+    {
+      "date": "2026-09-21",
+      "name_key": "keiro_no_hi",
+      "name": {
+        "vi": "Ngày Kính lão",
+        "ja": "敬老の日",
+        "en": "Respect for the Aged Day"
+      },
+      "kind": "public",
+      "source": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+      "status": "official"
+    },
+    {
+      "date": "2026-09-22",
+      "name_key": "kokumin_no_kyujitsu",
+      "name": {
+        "vi": "Ngày nghỉ quốc dân",
+        "ja": "国民の休日",
+        "en": "Citizens' Holiday"
+      },
+      "kind": "bridge",
+      "source": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+      "status": "official",
+      "note": "祝日法第3条第3項: a day sandwiched between two national holidays (9/21 and 9/23). Listed as 「休日」 in the Cabinet Office CSV."
+    },
+    {
+      "date": "2026-09-23",
+      "name_key": "shubun_no_hi",
+      "name": {
+        "vi": "Ngày Thu phân",
+        "ja": "秋分の日",
+        "en": "Autumnal Equinox Day"
+      },
+      "kind": "public",
+      "source": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+      "status": "official"
+    },
+    {
+      "date": "2026-10-12",
+      "name_key": "sports_no_hi",
+      "name": {
+        "vi": "Ngày Thể thao",
+        "ja": "スポーツの日",
+        "en": "Sports Day"
+      },
+      "kind": "public",
+      "source": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+      "status": "official"
+    },
+    {
+      "date": "2026-11-03",
+      "name_key": "bunka_no_hi",
+      "name": {
+        "vi": "Ngày Văn hóa",
+        "ja": "文化の日",
+        "en": "Culture Day"
+      },
+      "kind": "public",
+      "source": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+      "status": "official"
+    },
+    {
+      "date": "2026-11-23",
+      "name_key": "kinro_kansha_no_hi",
+      "name": {
+        "vi": "Ngày Cảm tạ Lao động",
+        "ja": "勤労感謝の日",
+        "en": "Labour Thanksgiving Day"
+      },
+      "kind": "public",
+      "source": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+      "status": "official"
+    }
+  ]
+}

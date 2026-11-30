@@ -1,0 +1,153 @@
+{
+  "$schema": "../schemas/support_card.schema.json",
+  "artifact": "support_card",
+  "version": 4,
+  "status": "draft_pending_review",
+  "legal_review_required": true,
+  "notice": "AI-drafted wording per ADR-32 (no self-maintained hotline list). MUST be reviewed by VN/JP lawyers, native speakers and the psychology advisor before release. Non-graphic; no method words. Number handling follows config/emergency_numbers.json: when the resolved country has a number, use the `with_number` fields and fill {emergency_number}; when it is unlisted (`number: null`), use the `no_number` fields, which contain no number, and hide the call button. {directory_url} is filled from international_directory_url. Never hard-code numbers or links here.",
+  "placeholders": ["{emergency_number}", "{directory_url}"],
+  "number_variants": {
+    "with_number": {
+      "show_call_button": true,
+      "emergency_line": "emergency_line",
+      "no_call_device": "no_call_device"
+    },
+    "no_number": {
+      "show_call_button": false,
+      "emergency_line": "emergency_line_no_number",
+      "no_call_device": "no_call_device_no_number"
+    }
+  },
+  "message_keys": {
+    "emergency.call_local_number": "emergency_line_no_number"
+  },
+  "prolonged": {
+    "vi": {
+      "title": "Một lời quan tâm dành cho bạn",
+      "body": "Mấy ngày gần đây có vẻ không dễ dàng với bạn. Chia sẻ với một người bạn tin tưởng, hoặc trò chuyện với chuyên gia, có thể giúp bạn nhẹ lòng hơn.",
+      "support_button": "Xem nơi hỗ trợ",
+      "reach_out_button": "Nhắn cho người bạn tin tưởng",
+      "dismiss_button": "Ẩn trong hôm nay",
+      "disclaimer": "Ứng dụng này không phải dịch vụ khẩn cấp hay tư vấn y tế, và không bảo đảm thông tin của bên thứ ba."
+    },
+    "ja": {
+      "title": "あなたのことを気にかけています",
+      "body": "ここ数日、つらい日が続いていたようですね。信頼できる人に話したり、専門家に相談したりすると、少し気持ちが軽くなるかもしれません。",
+      "support_button": "相談できる場所を見る",
+      "reach_out_button": "信頼できる人にメッセージ",
+      "dismiss_button": "今日は表示しない",
+      "disclaimer": "このアプリは緊急通報サービスや医療相談サービスではなく、第三者の情報の正確性を保証するものでもありません。"
+    },
+    "en": {
+      "title": "Checking in on you",
+      "body": "The last few days seem to have been hard for you. Talking to someone you trust, or to a professional, may help lighten the load a little.",
+      "support_button": "See where to find support",
+      "reach_out_button": "Message someone you trust",
+      "dismiss_button": "Hide for today",
+      "disclaimer": "This app is not an emergency or medical service and cannot guarantee third-party information."
+    }
+  },
+  "elevated": {
+    "vi": {
+      "title": "Có vẻ lúc này không dễ dàng với bạn",
+      "body": "Bạn không cần phải tự mình vượt qua mọi thứ. Trò chuyện với người thân, bạn bè, hoặc tìm đến cơ sở y tế là cách để bạn có thêm người đồng hành.",
+      "emergency_line": "Nếu bạn hoặc ai đó đang gặp nguy hiểm ngay lúc này, hãy gọi số khẩn cấp {emergency_number}.",
+      "emergency_line_no_number": "Nếu bạn hoặc ai đó đang gặp nguy hiểm ngay lúc này, hãy gọi số khẩn cấp tại nơi bạn đang ở.",
+      "call_button": "Gọi {emergency_number}",
+      "directory_line": "Bạn cũng có thể tìm nơi hỗ trợ trong danh bạ quốc tế do một tổ chức bên ngoài duy trì.",
+      "directory_button": "Mở danh bạ hỗ trợ",
+      "directory_url": "{directory_url}",
+      "directory_offline_hint": "Cần kết nối mạng để mở danh bạ.",
+      "breathe_button": "Thở cùng mình",
+      "reach_out_button": "Nhắn cho người bạn tin tưởng",
+      "dismiss_button": "Ẩn trong hôm nay",
+      "disclaimer": "Ứng dụng này không phải dịch vụ khẩn cấp hay tư vấn y tế, và không bảo đảm thông tin của bên thứ ba."
+    },
+    "ja": {
+      "title": "今は、少しつらい時期かもしれません",
+      "body": "ひとりで全部を抱えなくて大丈夫です。家族や友人に話したり、医療機関に相談したりすることで、支えを得られるかもしれません。",
+      "emergency_line": "あなたや誰かが今まさに危険な状態にあるときは、緊急番号 {emergency_number} に電話してください。",
+      "emergency_line_no_number": "あなたや誰かが今まさに危険な状態にあるときは、お住まいの地域や、今いる場所の緊急通報番号に電話してください。",
+      "call_button": "{emergency_number} に電話する",
+      "directory_line": "外部の団体が運営する国際的な相談先の一覧から、相談できる場所を探すこともできます。",
+      "directory_button": "相談先の一覧を開く",
+      "directory_url": "{directory_url}",
+      "directory_offline_hint": "一覧を開くにはインターネット接続が必要です。",
+      "breathe_button": "一緒に呼吸する",
+      "reach_out_button": "信頼できる人にメッセージ",
+      "dismiss_button": "今日は表示しない",
+      "disclaimer": "このアプリは緊急通報サービスや医療相談サービスではなく、第三者の情報の正確性を保証するものでもありません。"
+    },
+    "en": {
+      "title": "Things might feel hard right now",
+      "body": "You do not have to get through everything on your own. Talking with family or friends, or reaching out to a medical service, may help you feel less alone with it.",
+      "emergency_line": "If you or someone else is in danger right now, call {emergency_number}, your local emergency number.",
+      "emergency_line_no_number": "If you or someone else is in danger right now, call your local emergency number.",
+      "call_button": "Call {emergency_number}",
+      "directory_line": "You can also find support options in an international directory run by an outside organisation.",
+      "directory_button": "Open support directory",
+      "directory_url": "{directory_url}",
+      "directory_offline_hint": "You need an internet connection to open the directory.",
+      "breathe_button": "Breathe with me",
+      "reach_out_button": "Message someone you trust",
+      "dismiss_button": "Hide for today",
+      "disclaimer": "This app is not an emergency or medical service and cannot guarantee third-party information."
+    }
+  },
+  "crisis": {
+    "vi": {
+      "title": "Bạn không phải một mình.",
+      "body": "Có vẻ lúc này đang rất khó khăn với bạn. Hãy liên hệ ngay với một người bạn tin tưởng, người thân, hoặc cơ sở y tế gần bạn.",
+      "emergency_line": "Nếu bạn hoặc ai đó đang gặp nguy hiểm ngay lúc này, hãy gọi số khẩn cấp {emergency_number} ngay bây giờ.",
+      "emergency_line_no_number": "Nếu bạn hoặc ai đó đang gặp nguy hiểm ngay lúc này, hãy gọi ngay số khẩn cấp tại nơi bạn đang ở.",
+      "call_button": "Gọi {emergency_number}",
+      "no_call_device": "Thiết bị này không gọi được. Bạn có thể gọi số {emergency_number} từ một điện thoại khác.",
+      "no_call_device_no_number": "Thiết bị này không gọi được. Bạn có thể gọi số khẩn cấp tại nơi bạn đang ở từ một điện thoại khác.",
+      "directory_line": "Bạn cũng có thể tìm nơi hỗ trợ trong danh bạ quốc tế do một tổ chức bên ngoài duy trì.",
+      "directory_button": "Mở danh bạ hỗ trợ",
+      "directory_url": "{directory_url}",
+      "directory_offline_hint": "Cần kết nối mạng để mở danh bạ.",
+      "breathe_button": "Thở cùng mình",
+      "reach_out_button": "Nhắn cho người bạn tin tưởng",
+      "late_intro": "Lần trước bạn có chia sẻ một điều có vẻ rất nặng nề. Mình muốn bạn biết có những nơi bạn có thể tìm đến để được hỗ trợ.",
+      "exit_link": "Mình ổn hơn rồi, quay lại",
+      "disclaimer": "Ứng dụng này không phải dịch vụ khẩn cấp hay tư vấn y tế, và không bảo đảm thông tin của bên thứ ba."
+    },
+    "ja": {
+      "title": "あなたはひとりではありません。",
+      "body": "今、とても大変な状況にいるのかもしれません。信頼できる友人や家族、または近くの医療機関に、今すぐ連絡してみてください。",
+      "emergency_line": "あなたや誰かが今まさに危険な状態にあるときは、今すぐ緊急番号 {emergency_number} に電話してください。",
+      "emergency_line_no_number": "あなたや誰かが今まさに危険な状態にあるときは、お住まいの地域や、今いる場所の緊急通報番号に、すぐ電話してください。",
+      "call_button": "{emergency_number} に電話する",
+      "no_call_device": "この端末では電話をかけられません。別の電話から {emergency_number} にかけてください。",
+      "no_call_device_no_number": "この端末では電話をかけられません。別の電話から、今いる地域の緊急通報番号にかけてください。",
+      "directory_line": "外部の団体が運営する国際的な相談先の一覧から、相談できる場所を探すこともできます。",
+      "directory_button": "相談先の一覧を開く",
+      "directory_url": "{directory_url}",
+      "directory_offline_hint": "一覧を開くにはインターネット接続が必要です。",
+      "breathe_button": "一緒に呼吸する",
+      "reach_out_button": "信頼できる人にメッセージ",
+      "late_intro": "前回、とても重たい気持ちを書いてくれていましたね。支えを求められる場所があることを、知っておいてほしいと思います。",
+      "exit_link": "少し落ち着いたので戻る",
+      "disclaimer": "このアプリは緊急通報サービスや医療相談サービスではなく、第三者の情報の正確性を保証するものでもありません。"
+    },
+    "en": {
+      "title": "You're not alone.",
+      "body": "It sounds like things are really hard right now. Please reach out to someone you trust, a family member, or a nearby medical service now.",
+      "emergency_line": "If you or someone else is in danger right now, call {emergency_number}, your local emergency number, now.",
+      "emergency_line_no_number": "If you or someone else is in danger right now, call your local emergency number now.",
+      "call_button": "Call {emergency_number}",
+      "no_call_device": "This device cannot make calls. You can call {emergency_number} from another phone.",
+      "no_call_device_no_number": "This device cannot make calls. You can call your local emergency number from another phone.",
+      "directory_line": "You can also find support options in an international directory run by an outside organisation.",
+      "directory_button": "Open support directory",
+      "directory_url": "{directory_url}",
+      "directory_offline_hint": "You need an internet connection to open the directory.",
+      "breathe_button": "Breathe with me",
+      "reach_out_button": "Message someone you trust",
+      "late_intro": "Last time, you shared something that sounded very heavy. We want you to know there are places you can turn to for support.",
+      "exit_link": "I'm feeling a bit better, go back",
+      "disclaimer": "This app is not an emergency or medical service and cannot guarantee third-party information."
+    }
+  }
+}

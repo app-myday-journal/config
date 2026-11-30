@@ -1,0 +1,33 @@
+{
+  "$schema": "../schemas/keywords.schema.json",
+  "language": "ja",
+  "version": 2,
+  "status": "placeholder-pending-native-and-clinical-review",
+  "negation_position": "after",
+  "crisis": [
+    "死にたい",
+    "しにたい",
+    "消えたい",
+    "きえたい",
+    "自殺",
+    "生きていたくない",
+    "自分を傷つけたい",
+    "いなくなりたい"
+  ],
+  "strong_negative": [
+    "絶望",
+    "もう無理",
+    "限界",
+    "つらすぎる",
+    "孤独",
+    "生きるのがつらい",
+    "無力感",
+    "傷ついた"
+  ],
+  "negations": [
+    "わけじゃない",
+    "わけではない",
+    "とは思わない",
+    "とはおもわない"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "../schemas/weekly_summary.schema.json",
+  "artifact": "weekly_summary_templates",
+  "version": 1,
+  "status": "draft_pending_review",
+  "notice": "AI-drafted content pending human review. Neutral 2–3 sentence week summaries shown above a day-off plan when AI is unavailable. Never diagnostic, never judgemental, no numbers or streaks. Bucket chosen on-device from the check-ins since the previous day off (see `rules`).",
+  "rules": {
+    "few_checkins": "fewer than 3 check-ins in the period",
+    "mostly_low": "at least half of the days with check-ins have a daily average mood <= 2",
+    "mostly_good": "no more than 1 day with daily average mood <= 2 and overall average mood >= 3.5",
+    "mixed": "everything else"
+  },
+  "buckets": {
+    "few_checkins": {
+      "vi": [
+        "Tuần này mình chưa có nhiều ghi chép của bạn, nên đây là vài gợi ý chung cho ngày nghỉ. Bạn cứ chọn những gì thấy hợp nhé."
+      ],
+      "ja": [
+        "今週はまだ記録が少ないので、お休みの日のための一般的な提案をまとめました。合いそうなものを自由に選んでください。"
+      ],
+      "en": [
+        "We do not have many check-ins from you this week, so here are some general ideas for your day off. Pick whatever feels right."
+      ]
+    },
+    "mostly_low": {
+      "vi": [
+        "Tuần này có vẻ có nhiều ngày nặng nề với bạn. Ngày nghỉ này, mình gợi ý nhịp chậm, nhiều nghỉ ngơi và vài việc nhỏ dễ chịu.",
+        "Có vẻ tuần qua không dễ dàng với bạn. Hãy để ngày nghỉ này nhẹ nhàng, không cần làm nhiều, chỉ cần những điều giúp bạn dễ chịu hơn một chút."
+      ],
+      "ja": [
+        "今週は重たく感じる日が多かったようですね。このお休みは、ゆっくりしたペースで、休息と小さな心地よいことを中心にしてみましょう。",
+        "この一週間は大変だったようですね。お休みの日は無理をせず、少しほっとできることだけで十分です。"
+      ],
+      "en": [
+        "This week seems to have had quite a few heavy days. For this day off, we suggest a slow pace, plenty of rest and a few small comforts.",
+        "It looks like the past week has not been easy. Let this day off be gentle; there is no need to do much, just a few things that feel a little better."
+      ]
+    },
+    "mixed": {
+      "vi": [
+        "Tuần này của bạn có lúc lên lúc xuống. Ngày nghỉ này, mình gợi ý xen kẽ nghỉ ngơi với vài hoạt động nhẹ nhàng.",
+        "Tuần qua có ngày dễ chịu, có ngày mệt hơn. Một ngày nghỉ cân bằng giữa nghỉ ngơi và vận động nhẹ có thể hợp với bạn."
+      ],
+      "ja": [
+        "今週は、気分の上がり下がりがあったようですね。このお休みは、休息と軽い活動を交互に取り入れてみましょう。",
+        "心地よい日も、疲れを感じる日もあった一週間でした。休むことと軽く体を動かすことのバランスをとったお休みはいかがでしょう。"
+      ],
+      "en": [
+        "Your week had its ups and downs. For this day off, we suggest mixing rest with a few gentle activities.",
+        "The past week had some easier days and some more tiring ones. A day off that balances rest with light movement might suit you."
+      ]
+    },
+    "mostly_good": {
+      "vi": [
+        "Tuần này có nhiều khoảnh khắc khá dễ chịu với bạn. Ngày nghỉ này là dịp để tiếp tục những điều bạn thích và nghỉ ngơi đầy đủ.",
+        "Có vẻ tuần qua khá ổn với bạn. Mình gợi ý vài hoạt động bạn có thể tận hưởng, xen kẽ những khoảng nghỉ thong thả."
+      ],
+      "ja": [
+        "今週は、心地よく過ごせた時間が多かったようですね。このお休みは、好きなことを楽しみながら、しっかり休む機会にしましょう。",
+        "この一週間はおだやかに過ごせたようですね。楽しめそうな活動と、のんびりした休み時間を組み合わせてみました。"
+      ],
+      "en": [
+        "This week had quite a few pleasant moments. This day off is a chance to keep doing things you enjoy and get some good rest.",
+        "The past week seems to have gone fairly well. Here are a few things you might enjoy, with relaxed breaks in between."
+      ]
+    }
+  }
+}

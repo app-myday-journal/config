@@ -1,0 +1,170 @@
+{
+  "$schema": "../schemas/advice.schema.json",
+  "artifact": "advice_templates",
+  "version": 2,
+  "status": "draft_pending_review",
+  "notice": "AI-drafted content pending human review by native vi/ja/en speakers and a psychology advisor. Used when AI advice is not available: offline, no AI consent, timeout, quota, cost breaker, output-filter block, and fallbackReason=unclassified (ADR-25).",
+  "max_items": 3,
+  "last_resort_activity_id": "breathing_box_4",
+  "template_note": {
+    "vi": "Đây là những gợi ý mình chuẩn bị sẵn.",
+    "ja": "こちらは、あらかじめ用意しておいた提案です。",
+    "en": "These are ideas we prepared in advance."
+  },
+  "situations": {
+    "tired": {
+      "ack": {
+        "vi": [
+          "Cảm ơn bạn đã ghi lại. Mệt như vậy là điều dễ hiểu, có lẽ cơ thể bạn đang cần được nghỉ một chút.",
+          "Có vẻ hôm nay bạn đã dùng nhiều sức rồi. Chậm lại một chút cũng không sao đâu."
+        ],
+        "ja": [
+          "記録してくれてありがとう。そんなに疲れているのは無理もないことです。体が少し休みを求めているのかもしれません。",
+          "今日はたくさん力を使ったのですね。少しペースを落としても大丈夫です。"
+        ],
+        "en": [
+          "Thanks for checking in. Feeling this tired makes sense; your body may be asking for a little rest.",
+          "It sounds like today took a lot out of you. It is okay to slow down for a bit."
+        ]
+      },
+      "activity_ids": [
+        "warm_drink_pause",
+        "close_eyes_minute",
+        "stretch_seated",
+        "eyes_rest_far_look",
+        "stand_and_reach",
+        "sunlight_moment",
+        "message_friend"
+      ]
+    },
+    "anxious": {
+      "ack": {
+        "vi": [
+          "Cảm ơn bạn đã chia sẻ. Thấy bồn chồn, lo lắng như vậy thật không dễ chịu, và cảm giác của bạn là có thật.",
+          "Lo lắng có thể khiến mọi thứ dồn dập. Mình cùng chậm lại một chút nhé, từng hơi thở một."
+        ],
+        "ja": [
+          "話してくれてありがとう。そわそわして不安な気持ちは、とてもしんどいですよね。そう感じるのは自然なことです。",
+          "不安なときは、いろいろなことが一気に押し寄せてきますね。一緒に、ひと呼吸ずつゆっくりしてみましょう。"
+        ],
+        "en": [
+          "Thank you for sharing. Feeling on edge like this is really uncomfortable, and what you feel is real.",
+          "Worry can make everything feel rushed. Let's slow down together, one breath at a time."
+        ]
+      },
+      "activity_ids": [
+        "breathing_box_4",
+        "grounding_54321",
+        "feet_on_ground",
+        "breathing_slow_55",
+        "brain_dump_list",
+        "notice_three_sounds",
+        "call_someone"
+      ]
+    },
+    "sad": {
+      "ack": {
+        "vi": [
+          "Cảm ơn bạn đã chia sẻ. Thấy nặng nề như vậy là điều dễ hiểu.",
+          "Bạn không cần vội gạt nỗi buồn đi. Lúc này, hãy nhẹ nhàng với chính mình một chút nhé."
+        ],
+        "ja": [
+          "話してくれてありがとう。気持ちが重く感じるのは、無理もないことです。",
+          "悲しい気持ちを急いで追い払わなくても大丈夫です。今は、少しだけ自分にやさしくしてみませんか。"
+        ],
+        "en": [
+          "Thank you for sharing. It makes sense to feel heavy right now.",
+          "There is no need to rush past sadness. For now, try to be a little gentle with yourself."
+        ]
+      },
+      "activity_ids": [
+        "kind_words_self",
+        "message_friend",
+        "music_favorite_song",
+        "warm_drink_pause",
+        "look_at_sky",
+        "butterfly_hug",
+        "share_photo_memory"
+      ]
+    },
+    "angry": {
+      "ack": {
+        "vi": [
+          "Cảm ơn bạn đã ghi lại. Bực bội là cảm xúc bình thường, nhất là khi có điều gì đó không như ý.",
+          "Cơn giận thường cho thấy có điều gì đó quan trọng với bạn. Trước hết, mình cùng giúp cơ thể dịu xuống một chút nhé."
+        ],
+        "ja": [
+          "記録してくれてありがとう。思いどおりにいかないとき、イライラするのは自然なことです。",
+          "怒りは、あなたにとって大切な何かがあるサインかもしれません。まずは体を少し落ち着かせてみましょう。"
+        ],
+        "en": [
+          "Thanks for checking in. Feeling irritated is natural, especially when things have not gone the way you hoped.",
+          "Anger often shows that something matters to you. First, let's help your body settle a little."
+        ]
+      },
+      "activity_ids": [
+        "breathing_long_exhale",
+        "squeeze_release_hands",
+        "pause_before_reply",
+        "cool_water_face",
+        "walk_short_outside",
+        "shoulder_roll",
+        "write_unsent_note"
+      ]
+    },
+    "overwhelmed": {
+      "ack": {
+        "vi": [
+          "Cảm ơn bạn đã chia sẻ. Khi có quá nhiều thứ cùng lúc, thấy ngợp là điều rất dễ hiểu.",
+          "Bạn không cần giải quyết mọi thứ ngay bây giờ. Mình cùng bắt đầu từ một điều nhỏ thôi nhé."
+        ],
+        "ja": [
+          "話してくれてありがとう。いろいろなことが一度に重なると、いっぱいいっぱいになるのは当然です。",
+          "今すぐ全部を解決しなくて大丈夫です。小さなことを一つだけ、始めてみましょう。"
+        ],
+        "en": [
+          "Thank you for sharing. With so much at once, feeling swamped makes a lot of sense.",
+          "You do not have to sort everything out right now. Let's start with one small thing."
+        ]
+      },
+      "activity_ids": [
+        "breathing_box_4",
+        "one_next_step",
+        "close_eyes_minute",
+        "brain_dump_list",
+        "name_the_feeling",
+        "clear_desk",
+        "feet_on_ground",
+        "look_at_sky",
+        "call_someone"
+      ]
+    },
+    "generic": {
+      "ack": {
+        "vi": [
+          "Cảm ơn bạn đã chia sẻ. Cảm xúc lúc này của bạn là có thật và đáng được lắng nghe.",
+          "Dù bạn đang thấy thế nào, dành cho mình vài phút cũng là điều đáng làm."
+        ],
+        "ja": [
+          "話してくれてありがとう。今のあなたの気持ちは大切なものです。",
+          "どんな気持ちでも、自分のために数分使うのは大切なことです。"
+        ],
+        "en": [
+          "Thank you for sharing. What you are feeling right now matters.",
+          "Whatever you are feeling, taking a few minutes for yourself is worthwhile."
+        ]
+      },
+      "activity_ids": [
+        "breathing_box_4",
+        "warm_drink_pause",
+        "stretch_neck_shoulders",
+        "name_the_feeling",
+        "walk_short_outside",
+        "music_favorite_song",
+        "shoulder_roll",
+        "message_friend",
+        "call_someone"
+      ]
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "format": 1,
+  "version": 1796026306,
+  "generated_at": "2026-11-30T08:11:46Z",
+  "signed_at": "2026-11-30T08:11:46Z",
+  "max_age_days": 30,
+  "key_id": "95f26baf77e75022",
+  "artifacts": [
+    {
+      "id": "app_update",
+      "path": "artifacts/app_update.0100271aa2ef8c06.json",
+      "sha256": "0100271aa2ef8c06198015c12405593ac53c338b65f4866cf331b87c98a1633d",
+      "size": 348,
+      "min_app": "0.1.0"
+    },
+    {
+      "id": "catalog/catalog",
+      "path": "artifacts/catalog/catalog.8b0fe57695dd77e3.json",
+      "sha256": "8b0fe57695dd77e39a260f2ec3aca68b57fe88c1fcacbe9fa72d430c3cf7e45e",
+      "size": 308919,
+      "min_app": "0.1.0"
+    },
+    {
+      "id": "emergency_numbers",
+      "path": "artifacts/emergency_numbers.781680317d7132ba.json",
+      "sha256": "781680317d7132ba23af49d24398c246911bc06fd99acfeb4ba063aa45db91f2",
+      "size": 13090,
+      "min_app": "0.1.0"
+    },
+    {
+      "id": "holidays/jp/2026",
+      "path": "artifacts/holidays/jp/2026.759a021c2cea2229.json",
+      "sha256": "759a021c2cea222994c72144e098f200d23cb3ab57d06fd3e54f48c6b1ae3668",
+      "size": 6260,
+      "min_app": "0.1.0"
+    },
+    {
+      "id": "holidays/jp/2027",
+      "path": "artifacts/holidays/jp/2027.7babdc2944b6932f.json",
+      "sha256": "7babdc2944b6932fea4d2ca21450a213650890cc46f48a565862364d57b9f55a",
+      "size": 5760,
+      "min_app": "0.1.0"
+    },
+    {
+      "id": "holidays/vn/2026",
+      "path": "artifacts/holidays/vn/2026.40dc1394dc5d46dd.json",
+      "sha256": "40dc1394dc5d46dd351ff71db1fee89917fd4352a90c2a8e45e4acde65aab21b",
+      "size": 8802,
+      "min_app": "0.1.0"
+    },
+    {
+      "id": "holidays/vn/2027",
+      "path": "artifacts/holidays/vn/2027.cd1481ad9851a484.json",
+      "sha256": "cd1481ad9851a484323ddbb7fd5ea46b44c69bcd4266226b2a3f3fd977d45439",
+      "size": 11110,
+      "min_app": "0.1.0"
+    },
+    {
+      "id": "keywords/en",
+      "path": "artifacts/keywords/en.877c6de39e7306b4.json",
+      "sha256": "877c6de39e7306b41abf47ae8a68964f5b221835d6554287a0a7ebc5d08ab32b",
+      "size": 604,
+      "min_app": "0.1.0"
+    },
+    {
+      "id": "keywords/ja",
+      "path": "artifacts/keywords/ja.8be60a9e0c0cdf84.json",
+      "sha256": "8be60a9e0c0cdf847728a069dfc0041ac5a0a44a5dd4260058cb6656ffab0975",
+      "size": 695,
+      "min_app": "0.1.0"
+    },
+    {
+      "id": "keywords/vi",
+      "path": "artifacts/keywords/vi.8cf614339280f626.json",
+      "sha256": "8cf614339280f626ee74d28682d088c40748fc3be37d1fe21dbb9e96d52804c9",
+      "size": 728,
+      "min_app": "0.1.0"
+    },
+    {
+      "id": "templates/advice",
+      "path": "artifacts/templates/advice.042c32415d1658d4.json",
+      "sha256": "042c32415d1658d455ff3b7a565eacad4be38d8c22ce5c52c7d094f8b8873a85",
+      "size": 7377,
+      "min_app": "0.1.0"
+    },
+    {
+      "id": "templates/generic_plan",
+      "path": "artifacts/templates/generic_plan.5dceecd409bce0f6.json",
+      "sha256": "5dceecd409bce0f6c98ed54bb94ae9466e87bf09a9178fb654b7afa2c1d93dfe",
+      "size": 6108,
+      "min_app": "0.1.0"
+    },
+    {
+      "id": "templates/support_card",
+      "path": "artifacts/templates/support_card.6781a6abd1156c28.json",
+      "sha256": "6781a6abd1156c28a41d2a0713edca0eac10313796f7c5436896ceaa48f78c3d",
+      "size": 12029,
+      "min_app": "0.1.0"
+    },
+    {
+      "id": "templates/weekly_summary",
+      "path": "artifacts/templates/weekly_summary.e566f202229a52ae.json",
+      "sha256": "e566f202229a52aee1855ab47f9816f91e188a2e33256ff7b25e4ce691ad29bd",
+      "size": 4585,
+      "min_app": "0.1.0"
+    }
+  ]
+}

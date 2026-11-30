@@ -1,0 +1,183 @@
+{
+  "$schema": "../schemas/generic_plan.schema.json",
+  "artifact": "generic_plan",
+  "version": 3,
+  "status": "draft_pending_review",
+  "notice": "AI-drafted content pending human review. Generic day-off plans used with < 3 check-ins since the previous day off, offline, without AI consent, or when AI planning fails (ADR-17, UX §4.4). Each day off gets options_per_day (3) activities of EQUAL weight for the user to choose from: no main activity and no morning/afternoon/evening slots (client decision 04/11/2026). Selection: filter the day template's ordered candidates by context day_off + profile constraints (same rule as filterCatalog), skip ids already used in the current batch, take the first options_per_day; if fewer remain, allow ids used on earlier days; last resort = last_resort_activity_id. Multi-day breaks are planned in batches of at most max_days_per_batch days (ADR-20); day N of a batch uses day_sequence[N mod length], with N 0-based (the first day of every batch is N = 0, i.e. day_sequence[0] = rest).",
+  "max_days_per_batch": 5,
+  "last_resort_activity_id": "breathing_box_4",
+  "options_per_day": 3,
+  "summary": {
+    "vi": "Đây là vài gợi ý nhẹ nhàng cho ngày nghỉ. Bạn có thể đổi bất kỳ mục nào cho hợp với mình.",
+    "ja": "お休みの日のためのやさしい提案です。合わないものは自由に入れ替えてください。",
+    "en": "Here are a few gentle ideas for your day off. Feel free to swap anything that does not fit."
+  },
+  "notes": {
+    "few_checkins": {
+      "vi": "Kế hoạch này chung chung hơn vì tuần này mình chưa có nhiều ghi chép của bạn.",
+      "ja": "今週はまだ記録が少ないので、このプランは一般的な内容になっています。",
+      "en": "This plan is more general because we do not have many of your check-ins this week."
+    },
+    "offline": {
+      "vi": "Đây là kế hoạch chung. Mình sẽ cá nhân hóa khi có mạng.",
+      "ja": "こちらは一般的なプランです。オンラインになったら、あなたに合わせて作り直します。",
+      "en": "This is a general plan. We will personalise it when you are back online."
+    },
+    "template": {
+      "vi": "Đây là kế hoạch mình chuẩn bị sẵn.",
+      "ja": "こちらは、あらかじめ用意しておいたプランです。",
+      "en": "This is a plan we prepared in advance."
+    }
+  },
+  "one_day_template": "balanced",
+  "day_sequence": [
+    "rest",
+    "nature",
+    "creative",
+    "connect",
+    "balanced"
+  ],
+  "day_templates": {
+    "balanced": {
+      "candidates": [
+        "park_visit",
+        "morning_sunlight_walk",
+        "tea_ritual",
+        "read_book_chapter",
+        "slow_breakfast",
+        "evening_stroll",
+        "cook_simple_meal",
+        "stretch_full_body",
+        "warm_bath_soak",
+        "garden_care",
+        "walk_neighborhood",
+        "family_meal_together",
+        "library_visit",
+        "yoga_gentle",
+        "reflect_week_gently",
+        "board_game_home",
+        "morning_light_exercise",
+        "early_wind_down",
+        "video_call_family",
+        "walk_with_friend",
+        "watch_sunset",
+        "simple_picnic",
+        "sleep_in_gently",
+        "evening_chat_outside",
+        "nap_short",
+        "photo_walk"
+      ]
+    },
+    "rest": {
+      "candidates": [
+        "nap_short",
+        "sleep_in_gently",
+        "warm_bath_soak",
+        "lie_and_listen",
+        "slow_breakfast",
+        "foot_soak",
+        "daydream_window",
+        "stretch_neck_shoulders",
+        "early_wind_down",
+        "comfort_show",
+        "morning_tea_balcony",
+        "tea_ritual",
+        "read_book_chapter",
+        "breathing_box_4",
+        "stargazing",
+        "sit_under_tree",
+        "morning_sunlight_walk",
+        "movie_night_home",
+        "cloud_watching",
+        "walk_with_friend",
+        "evening_stroll",
+        "video_call_family",
+        "self_massage_relax"
+      ]
+    },
+    "nature": {
+      "candidates": [
+        "park_visit",
+        "morning_sunlight_walk",
+        "watch_sunset",
+        "waterside_walk",
+        "nature_sounds_outdoor",
+        "stargazing",
+        "sit_under_tree",
+        "walk_neighborhood",
+        "evening_stroll",
+        "collect_leaves_flowers",
+        "garden_care",
+        "evening_chat_outside",
+        "garden_visit",
+        "plant_tending",
+        "tea_ritual",
+        "simple_picnic",
+        "walk_with_friend",
+        "foot_soak",
+        "slow_breakfast",
+        "plant_seeds",
+        "pet_time",
+        "cloud_watching",
+        "video_call_family"
+      ]
+    },
+    "creative": {
+      "candidates": [
+        "cook_simple_meal",
+        "calligraphy_practice",
+        "make_playlist",
+        "bake_simple",
+        "origami_paper",
+        "write_freely",
+        "craft_knit",
+        "photo_walk",
+        "listen_album_full",
+        "coloring_page",
+        "sketch_outdoors",
+        "sing_along_home",
+        "walk_neighborhood",
+        "photo_album_memories",
+        "slow_breakfast",
+        "evening_stroll",
+        "jigsaw_puzzle",
+        "stargazing",
+        "collect_leaves_flowers",
+        "museum_visit",
+        "hobby_class",
+        "cook_together"
+      ]
+    },
+    "connect": {
+      "candidates": [
+        "video_call_family",
+        "walk_with_friend",
+        "family_meal_together",
+        "simple_picnic",
+        "visit_family",
+        "evening_chat_outside",
+        "board_game_home",
+        "breakfast_with_someone",
+        "movie_night_home",
+        "volunteer_light",
+        "message_friend",
+        "sing_along_home",
+        "play_catch",
+        "call_someone",
+        "cook_together",
+        "slow_breakfast",
+        "online_game_friends",
+        "coffee_with_friend",
+        "morning_sunlight_walk",
+        "tea_ritual",
+        "handwritten_card",
+        "evening_stroll",
+        "pet_time",
+        "morning_tea_balcony",
+        "three_good_things",
+        "photo_album_memories",
+        "plan_small_joy"
+      ]
+    }
+  }
+}

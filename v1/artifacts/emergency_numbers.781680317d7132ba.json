@@ -1,0 +1,337 @@
+{
+  "$schema": "./schemas/emergency_numbers.schema.json",
+  "version": 2,
+  "verified_at": "2026-10-30",
+  "international_directory_url": "https://findahelpline.com/",
+  "country_resolution": [
+    "network_mcc",
+    "user_setting"
+  ],
+  "unlisted_country": {
+    "number": null,
+    "message_key": "emergency.call_local_number",
+    "show_directory": true
+  },
+  "countries": [
+    {
+      "country": "AT",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "AU",
+      "number": "000",
+      "verified_at": "2026-10-30",
+      "source": "https://www.infrastructure.gov.au/media-communications/phone/triple-zero/how-call-triple-zero-000",
+      "note": "112 also works from mobile phones."
+    },
+    {
+      "country": "BE",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "BG",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "BR",
+      "number": "192",
+      "verified_at": "2026-10-30",
+      "source": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192",
+      "note": "192 = SAMU (medical). 190 police, 193 fire brigade."
+    },
+    {
+      "country": "CA",
+      "number": "911",
+      "verified_at": "2026-10-30",
+      "source": "https://crtc.gc.ca/eng/phone/911/"
+    },
+    {
+      "country": "CH",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://www.vugd.gov.lv/en/single-emergency-number-112-europe",
+      "note": "Non-EU: 112 operates here per the Latvian State Fire and Rescue Service page (EC page covers EU members only)."
+    },
+    {
+      "country": "CN",
+      "number": "120",
+      "verified_at": "2026-10-30",
+      "source": "https://english.shanghai.gov.cn/en-EmergencyNumbers/20241210/cbc5280b9f96440a93234bfc5e0c1023.html",
+      "note": "120 = medical emergencies (110 police, 119 fire). Source is the Shanghai municipal government page describing the three hotlines in China."
+    },
+    {
+      "country": "CY",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "CZ",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "DE",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "DK",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "EE",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "ES",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "FI",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "FR",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "GB",
+      "number": "999",
+      "verified_at": "2026-10-30",
+      "source": "https://www.gov.uk/guidance/999-and-112-the-uks-national-emergency-numbers",
+      "note": "112 also works in the UK."
+    },
+    {
+      "country": "GR",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "HK",
+      "number": "999",
+      "verified_at": "2026-10-30",
+      "source": "https://www.hkengage.gov.hk/en/essentials/basics/emergency-ambulance-services",
+      "note": "999 = police, fire, ambulance (992 SMS for speech/hearing impaired)."
+    },
+    {
+      "country": "HR",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "HU",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "ID",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://jdih.komdigi.go.id/produk_hukum/view/id/539/t/peraturan+menteri+komunikasi+dan+informatika+nomor+10+tahun+2016+tanggal+15+juli+2016",
+      "note": "Permenkominfo 10/2016 Art. 3(1): the single emergency call service uses 112."
+    },
+    {
+      "country": "IE",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "IN",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://112.gov.in/about",
+      "note": "ERSS single emergency number (police, fire & rescue, health)."
+    },
+    {
+      "country": "IS",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://www.vugd.gov.lv/en/single-emergency-number-112-europe",
+      "note": "Non-EU: 112 operates here per the Latvian State Fire and Rescue Service page (EC page covers EU members only)."
+    },
+    {
+      "country": "IT",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "JP",
+      "number": "119",
+      "verified_at": "2026-10-30",
+      "source": "https://www.tfd.metro.tokyo.lg.jp/kouhyou/kts/kts_54/kts04.html",
+      "note": "119 = fire & ambulance (110 = police)."
+    },
+    {
+      "country": "KR",
+      "number": "119",
+      "verified_at": "2026-10-30",
+      "source": "https://www.mfat.govt.nz/en/countries-and-regions/asia/republic-of-korea-south/new-zealand-embassy/emergency-numbers-in-korea",
+      "note": "119 = fire & rescue / ambulance (112 = police)."
+    },
+    {
+      "country": "LI",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://www.vugd.gov.lv/en/single-emergency-number-112-europe",
+      "note": "Non-EU: 112 operates here per the Latvian State Fire and Rescue Service page (EC page covers EU members only)."
+    },
+    {
+      "country": "LT",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "LU",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "LV",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "MT",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "MX",
+      "number": "911",
+      "verified_at": "2026-10-30",
+      "source": "https://www.exteriores.gob.es/Embajadas/mexico/es/Comunicacion/Noticias/Paginas/Articulos/Tel%C3%A9fono-de-emergencias-911.aspx",
+      "note": "911 is the single emergency number for all of Mexico (per the Spanish embassy in Mexico; no Mexican federal page reachable)."
+    },
+    {
+      "country": "MY",
+      "number": "999",
+      "verified_at": "2026-10-30",
+      "source": "https://www.malaysia.gov.my/en/topics/mers-999-emergency-line",
+      "note": "MERS 999 connects police, fire & rescue, Ministry of Health, civil defence."
+    },
+    {
+      "country": "NL",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "NO",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://www.vugd.gov.lv/en/single-emergency-number-112-europe",
+      "note": "Non-EU: 112 operates here per the Latvian State Fire and Rescue Service page (EC page covers EU members only)."
+    },
+    {
+      "country": "NZ",
+      "number": "111",
+      "verified_at": "2026-10-30",
+      "source": "https://www.police.govt.nz/node/54097"
+    },
+    {
+      "country": "PH",
+      "number": "911",
+      "verified_at": "2026-10-30",
+      "source": "https://calabarzon.dilg.gov.ph/one-number-for-all-emergencies-unified-911-to-launch-nationwide/",
+      "note": "Unified 911 (DILG) for police, fire, medical and disaster response."
+    },
+    {
+      "country": "PL",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "PT",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "RO",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "SE",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "SG",
+      "number": "995",
+      "verified_at": "2026-10-30",
+      "source": "https://scdf.gov.sg/home/about-us/information-on-ems/scdf-emergency-medical-services",
+      "note": "995 = SCDF emergency ambulance & fire (999 = police)."
+    },
+    {
+      "country": "SI",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "SK",
+      "number": "112",
+      "verified_at": "2026-10-30",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/european-112-day-raising-awareness-single-european-emergency-number-112"
+    },
+    {
+      "country": "TH",
+      "number": "1669",
+      "verified_at": "2026-10-30",
+      "source": "https://www.thailand.go.th/issue-focus-detail/009_152",
+      "note": "1669 = National Institute for Emergency Medicine (medical emergencies). 191 = police."
+    },
+    {
+      "country": "TW",
+      "number": "119",
+      "verified_at": "2026-10-30",
+      "source": "https://www.fire.ntpc.gov.tw/eng/PageDoc?fid=231",
+      "note": "119 = fire & ambulance (110 police). Source is a municipal (New Taipei City) fire department; no national-agency page reachable — reviewer should confirm."
+    },
+    {
+      "country": "US",
+      "number": "911",
+      "verified_at": "2026-10-30",
+      "source": "https://www.911.gov/about"
+    },
+    {
+      "country": "VN",
+      "number": "115",
+      "verified_at": "2026-10-30",
+      "source": "https://luatvietnam.vn/linh-vuc-khac/se-thay-cac-so-113-114-115-bang-dau-so-nao-883-104078-article.html",
+      "note": "Thông tư 22/2014/TT-BTTTT, Điều 13: 115 = cấp cứu y tế (113 police, 114 fire, 112 search & rescue). A merger of 113/114/115 into a single 113 is being drafted (projected from Q3/2027, https://tuoitre.vn/113-se-thanh-tong-dai-chung-cho-cap-cuu-cuu-hoa-cuu-nan-toan-quoc-202604171813556.htm) — re-verify before each release."
+    }
+  ]
+}
